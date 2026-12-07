@@ -11,12 +11,14 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
+
 body{
  background:#f8f2e8;
  color:#69533c;
  font-family:'Poppins',sans-serif;
  overflow-x:hidden;
 }
+
 .script{font-family:'Great Vibes',cursive}
 .small{letter-spacing:4px;font-size:11px}
 
@@ -39,6 +41,7 @@ body{
  center/cover;
  transition:opacity 1s ease,visibility 1s;
 }
+
 .cover-box{
  width:100%;
  max-width:650px;
@@ -46,15 +49,18 @@ body{
  padding:55px 20px;
  animation:appear 2s ease;
 }
+
 @keyframes appear{
  from{opacity:0;transform:translateY(35px)}
  to{opacity:1;transform:translateY(0)}
 }
+
 .cover-title{
  font-size:75px;
  margin:25px 0;
  font-weight:400;
 }
+
 .open-btn{
  display:inline-block;
  margin-top:30px;
@@ -67,7 +73,12 @@ body{
  font-size:12px;
  transition:.3s;
 }
-.open-btn:hover{background:#80613e;transform:scale(1.05)}
+
+.open-btn:hover{
+ background:#80613e;
+ transform:scale(1.05);
+}
+
 #cover.hide{
  opacity:0;
  visibility:hidden;
@@ -80,10 +91,12 @@ body{
  visibility:hidden;
  transition:opacity 1.5s ease;
 }
+
 #invitation.show{
  opacity:1;
  visibility:visible;
 }
+
 .hero{
  min-height:65vh;
  display:flex;
@@ -97,33 +110,39 @@ body{
  center/cover;
  color:white;
 }
+
 .hero h1{
  font-size:65px;
  margin:20px 0;
  font-weight:400;
 }
+
 section{
  padding:75px 20px;
  text-align:center;
 }
+
 .section-title{
  font-family:'Great Vibes',cursive;
  font-size:55px;
  color:#a17b4d;
  margin-bottom:25px;
 }
+
 .names{
  font-family:'Great Vibes',cursive;
  font-size:58px;
  color:#a17b4d;
  margin:12px 0;
 }
+
 .parents{
  font-size:13px;
  letter-spacing:1px;
  margin-bottom:18px;
  line-height:2;
 }
+
 .divider{
  width:100px;
  height:1px;
@@ -133,6 +152,7 @@ section{
 
 /* COUNTDOWN */
 .count-section{background:#eee4d4}
+
 .countdown{
  display:flex;
  justify-content:center;
@@ -141,6 +161,7 @@ section{
  max-width:550px;
  margin:35px auto 0;
 }
+
 .time{
  flex:1;
  min-width:0;
@@ -148,13 +169,19 @@ section{
  background:#fffaf1;
  border:1px solid #dfcba7;
 }
+
 .time strong{
  display:block;
  font-size:27px;
  font-weight:500;
  color:#a17b4d;
 }
-.time span{font-size:10px;letter-spacing:1px}
+
+.time span{
+ font-size:10px;
+ letter-spacing:1px;
+}
+
 @media(max-width:380px){
  .countdown{gap:5px}
  .time{padding:15px 2px}
@@ -167,9 +194,10 @@ section{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
  gap:25px;
- max-width:900px;
+ max-width:1000px;
  margin:35px auto;
 }
+
 .card{
  background:#fffaf1;
  padding:40px 20px;
@@ -177,18 +205,22 @@ section{
  box-shadow:0 8px 25px #8a70421c;
  transition:.3s;
 }
+
 .card:hover{transform:translateY(-7px)}
+
 .card h2{
  font-family:'Cormorant Garamond',serif;
  font-size:36px;
  font-weight:500;
 }
+
 .date{
  font-family:'Cormorant Garamond',serif;
  font-size:30px;
  color:#a17b4d;
  margin:20px 0;
 }
+
 .btn{
  display:inline-block;
  margin-top:20px;
@@ -223,6 +255,7 @@ footer{
  padding:45px 15px;
  text-align:center;
 }
+
 footer .script{font-size:55px}
 
 @media(max-width:500px){
@@ -242,7 +275,7 @@ footer .script{font-size:55px}
  <source src="ritussong.mp3" type="audio/mpeg">
 </audio>
 
-<!-- SEPARATE FIRST PAGE -->
+<!-- FIRST PAGE -->
 <div id="cover">
  <div class="cover-box">
 
@@ -274,7 +307,7 @@ footer .script{font-size:55px}
  <div>
   <p class="small">A BEAUTIFUL BEGINNING</p>
   <h1 class="script">Bhawan & Nandni</h1>
-  <p class="small">23 - 24 JANUARY 2027</p>
+  <p class="small">23 - 25 JANUARY 2027</p>
  </div>
 </header>
 
@@ -347,15 +380,21 @@ footer .script{font-size:55px}
 
  <h2 class="section-title">Wedding Celebrations</h2>
 
- <p class="small">TWO BEAUTIFUL DAYS</p>
+ <p class="small">THREE BEAUTIFUL DAYS</p>
 
  <div class="events">
 
+  <!-- RECEPTION -->
   <div class="card">
+
    <p class="small">FIRST CELEBRATION</p>
+
    <h2>Reception</h2>
+
    <p class="date">23 January 2027</p>
+
    <div class="divider"></div>
+
    <p>Global Palace</p>
    <p>Hyderabad</p>
 
@@ -364,13 +403,20 @@ footer .script{font-size:55px}
    target="_blank">
    VIEW LOCATION
    </a>
+
   </div>
 
+  <!-- MEHNDI -->
   <div class="card">
+
    <p class="small">SECOND CELEBRATION</p>
+
    <h2>Mehndi Night</h2>
+
    <p class="date">24 January 2027</p>
+
    <div class="divider"></div>
+
    <p>Qasim Banquet</p>
    <p>Hyderabad</p>
 
@@ -379,6 +425,27 @@ footer .script{font-size:55px}
    target="_blank">
    VIEW LOCATION
    </a>
+
+  </div>
+
+  <!-- BARAAT -->
+  <div class="card">
+
+   <p class="small">THIRD CELEBRATION</p>
+
+   <h2>Baraat</h2>
+
+   <p class="date">25 January 2027</p>
+
+   <div class="divider"></div>
+
+   <p class="small">BARAAT DEPARTURE</p>
+
+   <p style="margin-top:12px;line-height:2">
+    The Baraat will depart<br>
+    for Mirpurkhas.
+   </p>
+
   </div>
 
  </div>
@@ -401,10 +468,13 @@ footer .script{font-size:55px}
 </section>
 
 <footer>
+
  <p class="script">With Love</p>
+
  <p class="small" style="margin-top:15px">
   BHAWAN & NANDNI • 2027
  </p>
+
 </footer>
 
 </main>
