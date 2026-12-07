@@ -4,123 +4,603 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bhawan & Nandni | Wedding Invitation</title>
+<title>Bhawan & Nandni Wedding</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:#f8f2e8;color:#69533c;font-family:'Poppins',sans-serif}
-.hero{
- min-height:100vh;display:flex;align-items:center;
- justify-content:center;text-align:center;padding:30px;
- background:linear-gradient(#241b1660,#241b1660),
- url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600') center/cover;
- color:#fff
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
 }
-.hero-content{border:1px solid #e5d2a8;padding:55px 25px;max-width:650px;width:100%;animation:fade 2s}
-@keyframes fade{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-.script{font-family:'Great Vibes',cursive;font-size:65px;font-weight:400}
-.small{letter-spacing:4px;font-size:12px;margin:20px 0}
-h2{font-family:'Cormorant Garamond',serif;font-size:38px;font-weight:500}
-section{padding:75px 20px;text-align:center}
-.section-title{font-family:'Great Vibes',cursive;font-size:52px;color:#a17b4d;margin-bottom:20px}
-.names{font-family:'Great Vibes',cursive;font-size:54px;color:#a17b4d}
-.parents{font-size:13px;letter-spacing:1px;margin:10px 0 30px}
-.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;max-width:900px;margin:35px auto}
-.card{background:#fffaf1;padding:35px 20px;border:1px solid #dfcba7;box-shadow:0 8px 25px #8a70421c}
-.date{font-family:'Cormorant Garamond',serif;font-size:35px;color:#a17b4d;margin:15px}
-.btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#a17b4d;color:white;text-decoration:none;font-size:12px;letter-spacing:2px}
-.countdown{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin:30px}
-.time{background:#fffaf1;padding:18px;min-width:75px;border:1px solid #dfcba7}
-.time strong{display:block;font-size:26px}
-footer{background:#49372b;color:#f8f2e8;padding:40px 15px;text-align:center}
-@media(max-width:500px){.script{font-size:49px}.names{font-size:42px}h2{font-size:30px}}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:#f8f2e8;
+ color:#69533c;
+ font-family:'Poppins',sans-serif;
+ overflow-x:hidden;
+}
+
+.script{
+ font-family:'Great Vibes',cursive;
+}
+
+.small{
+ letter-spacing:4px;
+ font-size:11px;
+}
+
+/* FIRST PAGE */
+
+#cover{
+ min-height:100vh;
+ width:100%;
+ position:fixed;
+ inset:0;
+ z-index:1000;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:20px;
+ color:white;
+
+ background:
+ linear-gradient(#21170b77,#21170b88),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600')
+ center/cover;
+ transition:opacity 1s ease,visibility 1s;
+}
+
+.cover-box{
+ width:100%;
+ max-width:650px;
+ border:1px solid #e6cf9c;
+ padding:55px 20px;
+ animation:appear 2s ease;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(35px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.cover-title{
+ font-size:75px;
+ margin:25px 0;
+ font-weight:400;
+}
+
+.open-btn{
+ display:inline-block;
+ margin-top:30px;
+ padding:15px 35px;
+ border:1px solid #e8d2a5;
+ color:white;
+ background:#a17b4d;
+ cursor:pointer;
+ letter-spacing:3px;
+ font-size:12px;
+ transition:.3s;
+}
+
+.open-btn:hover{
+ background:#80613e;
+ transform:scale(1.05);
+}
+
+#cover.hide{
+ opacity:0;
+ visibility:hidden;
+ pointer-events:none;
+}
+
+/* MAIN INVITATION */
+
+#invitation{
+ opacity:0;
+ visibility:hidden;
+ transition:opacity 1.5s ease;
+}
+
+#invitation.show{
+ opacity:1;
+ visibility:visible;
+}
+
+.hero{
+ min-height:65vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:60px 20px;
+ background:
+ linear-gradient(#21170b55,#21170b55),
+ url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600')
+ center/cover;
+ color:white;
+}
+
+.hero h1{
+ font-size:65px;
+ margin:20px 0;
+ font-weight:400;
+}
+
+section{
+ padding:75px 20px;
+ text-align:center;
+}
+
+.section-title{
+ font-family:'Great Vibes',cursive;
+ font-size:55px;
+ color:#a17b4d;
+ margin-bottom:25px;
+}
+
+.names{
+ font-family:'Great Vibes',cursive;
+ font-size:58px;
+ color:#a17b4d;
+ margin:12px 0;
+}
+
+.parents{
+ font-size:13px;
+ letter-spacing:1px;
+ margin-bottom:30px;
+}
+
+.divider{
+ width:100px;
+ height:1px;
+ background:#c8a66b;
+ margin:25px auto;
+}
+
+/* COUNTDOWN */
+
+.count-section{
+ background:#eee4d4;
+}
+
+.countdown{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ gap:10px;
+ max-width:550px;
+ margin:35px auto 0;
+}
+
+.time{
+ flex:1;
+ min-width:0;
+ padding:18px 5px;
+ background:#fffaf1;
+ border:1px solid #dfcba7;
+}
+
+.time strong{
+ display:block;
+ font-size:27px;
+ font-weight:500;
+ color:#a17b4d;
+}
+
+.time span{
+ font-size:10px;
+ letter-spacing:1px;
+}
+
+@media(max-width:380px){
+ .countdown{gap:5px}
+ .time{padding:15px 2px}
+ .time strong{font-size:21px}
+ .time span{font-size:9px}
+}
+
+/* EVENTS */
+
+.events{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+ gap:25px;
+ max-width:900px;
+ margin:35px auto;
+}
+
+.card{
+ background:#fffaf1;
+ padding:40px 20px;
+ border:1px solid #dfcba7;
+ box-shadow:0 8px 25px #8a70421c;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-7px);
+}
+
+.card h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:36px;
+ font-weight:500;
+}
+
+.date{
+ font-family:'Cormorant Garamond',serif;
+ font-size:30px;
+ color:#a17b4d;
+ margin:20px 0;
+}
+
+.btn{
+ display:inline-block;
+ margin-top:20px;
+ padding:12px 25px;
+ background:#a17b4d;
+ color:white;
+ text-decoration:none;
+ font-size:11px;
+ letter-spacing:2px;
+}
+
+/* MUSIC */
+
+.music-control{
+ position:fixed;
+ right:18px;
+ bottom:20px;
+ z-index:900;
+ background:#a17b4d;
+ color:white;
+ border:none;
+ border-radius:50px;
+ padding:13px 18px;
+ cursor:pointer;
+ box-shadow:0 4px 15px #0003;
+ display:none;
+}
+
+/* FOOTER */
+
+footer{
+ background:#49372b;
+ color:#f8f2e8;
+ padding:45px 15px;
+ text-align:center;
+}
+
+footer .script{
+ font-size:55px;
+}
+
+@media(max-width:500px){
+ .cover-title{font-size:52px}
+ .hero h1{font-size:48px}
+ .names{font-size:45px}
+ .section-title{font-size:45px}
+ section{padding:60px 15px}
+}
 </style>
 </head>
+
 <body>
 
-<header class="hero">
- <div class="hero-content">
+<!-- BACKGROUND MUSIC -->
+<audio id="weddingSong" loop preload="auto">
+ <source src="ritussong.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SEPARATE FIRST PAGE -->
+
+<div id="cover">
+ <div class="cover-box">
+
   <p class="small">THE WEDDING INVITATION</p>
+
+  <h1 class="script cover-title">
+   Bhawan & Nandni
+  </h1>
+
+  <div class="divider" style="background:#e6cf9c"></div>
+
+  <p class="small">
+   TOGETHER WITH THEIR FAMILIES
+  </p>
+
+  <h2 style="font-family:'Cormorant Garamond';font-size:35px;margin-top:20px">
+   Request The Pleasure Of Your Company
+  </h2>
+
+  <button class="open-btn" onclick="openInvitation()">
+   OPEN INVITATION
+  </button>
+
+ </div>
+</div>
+
+
+<!-- MAIN INVITATION -->
+
+<main id="invitation">
+
+<header class="hero">
+ <div>
+  <p class="small">A BEAUTIFUL BEGINNING</p>
   <h1 class="script">Bhawan & Nandni</h1>
-  <p class="small">TOGETHER WITH THEIR FAMILIES</p>
-  <h2>We Invite You</h2>
-  <p class="small">TO CELEBRATE OUR SPECIAL MOMENTS</p>
-  <a href="#invitation" class="btn">OPEN INVITATION</a>
+  <p class="small">23 - 24 JANUARY 2027</p>
  </div>
 </header>
 
-<section id="invitation">
- <p class="small">WITH LOVE AND BLESSINGS</p>
- <h2 class="section-title">The Wedding Of</h2>
- <div class="names">Bhawan Kewlani</div>
- <p class="parents">S/O Vidya Lal Chand Kewlani</p>
- <h2>&</h2>
- <div class="names">Nandni Mukhi</div>
- <p class="parents">D/O Rani Babu Mukhi</p>
- <p>Request the pleasure of your company<br>at their wedding celebrations.</p>
-</section>
 
-<section style="background:#eee4d4">
- <h2 class="section-title">Save The Dates</h2>
- <p>Two beautiful celebrations, one special occasion.</p>
- <div class="countdown" id="countdown">
-  <div class="time"><strong id="days">00</strong>Days</div>
-  <div class="time"><strong id="hours">00</strong>Hours</div>
-  <div class="time"><strong id="minutes">00</strong>Minutes</div>
-  <div class="time"><strong id="seconds">00</strong>Seconds</div>
- </div>
-</section>
+<!-- COUPLE DETAILS -->
 
 <section>
+
+ <p class="small">WITH LOVE AND BLESSINGS</p>
+
+ <h2 class="section-title">The Wedding Of</h2>
+
+ <div class="names">Bhawan Kewlani</div>
+
+ <p class="parents">
+  S/O Vidya Lal Chand Kewlani
+ </p>
+
+ <div class="divider"></div>
+
+ <h2 style="font-family:'Great Vibes';font-size:45px">
+  &
+ </h2>
+
+ <div class="names">Nandni Mukhi</div>
+
+ <p class="parents">
+  D/O Rani Babu Mukhi
+ </p>
+
+ <p style="line-height:2">
+  Request the pleasure of your company<br>
+  at their wedding celebrations.
+ </p>
+
+</section>
+
+
+<!-- COUNTDOWN -->
+
+<section class="count-section">
+
+ <h2 class="section-title">Save The Date</h2>
+
+ <p class="small">COUNTDOWN TO THE CELEBRATION</p>
+
+ <div class="countdown" id="countdown">
+
+  <div class="time">
+   <strong id="days">00</strong>
+   <span>DAYS</span>
+  </div>
+
+  <div class="time">
+   <strong id="hours">00</strong>
+   <span>HOURS</span>
+  </div>
+
+  <div class="time">
+   <strong id="minutes">00</strong>
+   <span>MINUTES</span>
+  </div>
+
+  <div class="time">
+   <strong id="seconds">00</strong>
+   <span>SECONDS</span>
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- WEDDING EVENTS -->
+
+<section>
+
  <h2 class="section-title">Wedding Celebrations</h2>
+
+ <p class="small">TWO BEAUTIFUL DAYS</p>
+
  <div class="events">
+
+  <!-- RECEPTION -->
+
   <div class="card">
+
    <p class="small">FIRST CELEBRATION</p>
+
    <h2>Reception</h2>
+
    <p class="date">23 January 2027</p>
+
+   <div class="divider"></div>
+
    <p>Global Palace</p>
    <p>Hyderabad</p>
-   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Global+Palace+Hyderabad+Pakistan" target="_blank">VIEW LOCATION</a>
+
+   <a class="btn"
+   href="https://www.google.com/maps/search/?api=1&query=Global+Palace+Hyderabad+Pakistan"
+   target="_blank">
+   VIEW LOCATION
+   </a>
+
   </div>
+
+
+  <!-- MEHNDI -->
+
   <div class="card">
+
    <p class="small">SECOND CELEBRATION</p>
+
    <h2>Mehndi Night</h2>
+
    <p class="date">24 January 2027</p>
+
+   <div class="divider"></div>
+
    <p>Qasim Banquet</p>
    <p>Hyderabad</p>
-   <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Qasim+Banquet+Hyderabad+Pakistan" target="_blank">VIEW LOCATION</a>
+
+   <a class="btn"
+   href="https://www.google.com/maps/search/?api=1&query=Qasim+Banquet+Hyderabad+Pakistan"
+   target="_blank">
+   VIEW LOCATION
+   </a>
+
   </div>
+
  </div>
+
 </section>
+
+
+<!-- ENDING -->
 
 <section style="background:#eee4d4">
+
  <h2 class="section-title">Your Presence Is Our Gift</h2>
- <p>We look forward to celebrating these beautiful moments with you.</p>
- <p class="names" style="margin-top:25px">Bhawan & Nandni</p>
+
+ <p style="line-height:2">
+  Your presence and blessings will make<br>
+  our celebrations even more special.
+ </p>
+
+ <div class="names" style="margin-top:30px">
+  Bhawan & Nandni
+ </div>
+
 </section>
 
+
 <footer>
+
  <p class="script">With Love</p>
- <p style="margin-top:15px">BH​AWAN & NANDNI • 2027</p>
+
+ <p class="small" style="margin-top:15px">
+  BHAWAN & NANDNI • 2027
+ </p>
+
 </footer>
 
+</main>
+
+
+<!-- MUSIC BUTTON -->
+
+<button class="music-control" id="musicButton"
+ onclick="toggleMusic()">
+ ♫ Pause Music
+</button>
+
+
 <script>
-const weddingDate = new Date("January 23, 2027 00:00:00").getTime();
-function updateCountdown(){
- const now=Date.now();
- const distance=weddingDate-now;
- if(distance<=0){
-  document.getElementById("countdown").innerHTML="The celebrations have begun!";
-  return;
- }
- document.getElementById("days").textContent=Math.floor(distance/86400000);
- document.getElementById("hours").textContent=Math.floor(distance%86400000/3600000);
- document.getElementById("minutes").textContent=Math.floor(distance%3600000/60000);
- document.getElementById("seconds").textContent=Math.floor(distance%60000/1000);
+
+/* OPEN INVITATION + START MUSIC */
+
+function openInvitation(){
+
+ const cover = document.getElementById("cover");
+ const invitation = document.getElementById("invitation");
+ const song = document.getElementById("weddingSong");
+ const musicButton = document.getElementById("musicButton");
+
+ cover.classList.add("hide");
+
+ invitation.classList.add("show");
+
+ musicButton.style.display = "block";
+
+ song.play().then(()=>{
+  musicButton.innerHTML = "♫ Pause Music";
+ }).catch(()=>{
+  musicButton.innerHTML = "♫ Play Music";
+ });
+
+ window.scrollTo({
+  top:0,
+  behavior:"smooth"
+ });
+
 }
+
+
+/* MUSIC PLAY / PAUSE */
+
+function toggleMusic(){
+
+ const song = document.getElementById("weddingSong");
+ const button = document.getElementById("musicButton");
+
+ if(song.paused){
+
+  song.play().then(()=>{
+   button.innerHTML = "♫ Pause Music";
+  }).catch(()=>{
+   button.innerHTML = "♫ Play Music";
+  });
+
+ }else{
+
+  song.pause();
+  button.innerHTML = "♫ Play Music";
+
+ }
+
+}
+
+
+/* COUNTDOWN */
+
+const weddingDate =
+ new Date("January 23, 2027 00:00:00").getTime();
+
+function updateCountdown(){
+
+ const now = new Date().getTime();
+ const distance = weddingDate-now;
+
+ if(distance <= 0){
+
+  document.getElementById("countdown").innerHTML =
+  "The celebrations have begun!";
+
+  return;
+
+ }
+
+ const d = Math.floor(distance/(1000*60*60*24));
+ const h = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+ const m = Math.floor((distance%(1000*60*60))/(1000*60));
+ const s = Math.floor((distance%(1000*60))/1000);
+
+ document.getElementById("days").innerText=d;
+ document.getElementById("hours").innerText=h;
+ document.getElementById("minutes").innerText=m;
+ document.getElementById("seconds").innerText=s;
+
+}
+
 updateCountdown();
 setInterval(updateCountdown,1000);
+
 </script>
+
 </body>
 </html>
