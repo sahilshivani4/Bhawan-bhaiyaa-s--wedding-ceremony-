@@ -9,32 +9,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-
 body{
  background:#f8f2e8;
  color:#69533c;
  font-family:'Poppins',sans-serif;
  overflow-x:hidden;
 }
-
-.script{
- font-family:'Great Vibes',cursive;
-}
-
-.small{
- letter-spacing:4px;
- font-size:11px;
-}
+.script{font-family:'Great Vibes',cursive}
+.small{letter-spacing:4px;font-size:11px}
 
 /* FIRST PAGE */
-
 #cover{
  min-height:100vh;
  width:100%;
@@ -47,14 +33,12 @@ body{
  text-align:center;
  padding:20px;
  color:white;
-
  background:
  linear-gradient(#21170b77,#21170b88),
  url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600')
  center/cover;
  transition:opacity 1s ease,visibility 1s;
 }
-
 .cover-box{
  width:100%;
  max-width:650px;
@@ -62,18 +46,15 @@ body{
  padding:55px 20px;
  animation:appear 2s ease;
 }
-
 @keyframes appear{
  from{opacity:0;transform:translateY(35px)}
  to{opacity:1;transform:translateY(0)}
 }
-
 .cover-title{
  font-size:75px;
  margin:25px 0;
  font-weight:400;
 }
-
 .open-btn{
  display:inline-block;
  margin-top:30px;
@@ -86,12 +67,7 @@ body{
  font-size:12px;
  transition:.3s;
 }
-
-.open-btn:hover{
- background:#80613e;
- transform:scale(1.05);
-}
-
+.open-btn:hover{background:#80613e;transform:scale(1.05)}
 #cover.hide{
  opacity:0;
  visibility:hidden;
@@ -99,18 +75,15 @@ body{
 }
 
 /* MAIN INVITATION */
-
 #invitation{
  opacity:0;
  visibility:hidden;
  transition:opacity 1.5s ease;
 }
-
 #invitation.show{
  opacity:1;
  visibility:visible;
 }
-
 .hero{
  min-height:65vh;
  display:flex;
@@ -124,38 +97,33 @@ body{
  center/cover;
  color:white;
 }
-
 .hero h1{
  font-size:65px;
  margin:20px 0;
  font-weight:400;
 }
-
 section{
  padding:75px 20px;
  text-align:center;
 }
-
 .section-title{
  font-family:'Great Vibes',cursive;
  font-size:55px;
  color:#a17b4d;
  margin-bottom:25px;
 }
-
 .names{
  font-family:'Great Vibes',cursive;
  font-size:58px;
  color:#a17b4d;
  margin:12px 0;
 }
-
 .parents{
  font-size:13px;
  letter-spacing:1px;
- margin-bottom:30px;
+ margin-bottom:18px;
+ line-height:2;
 }
-
 .divider{
  width:100px;
  height:1px;
@@ -164,11 +132,7 @@ section{
 }
 
 /* COUNTDOWN */
-
-.count-section{
- background:#eee4d4;
-}
-
+.count-section{background:#eee4d4}
 .countdown{
  display:flex;
  justify-content:center;
@@ -177,7 +141,6 @@ section{
  max-width:550px;
  margin:35px auto 0;
 }
-
 .time{
  flex:1;
  min-width:0;
@@ -185,19 +148,13 @@ section{
  background:#fffaf1;
  border:1px solid #dfcba7;
 }
-
 .time strong{
  display:block;
  font-size:27px;
  font-weight:500;
  color:#a17b4d;
 }
-
-.time span{
- font-size:10px;
- letter-spacing:1px;
-}
-
+.time span{font-size:10px;letter-spacing:1px}
 @media(max-width:380px){
  .countdown{gap:5px}
  .time{padding:15px 2px}
@@ -206,7 +163,6 @@ section{
 }
 
 /* EVENTS */
-
 .events{
  display:grid;
  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
@@ -214,7 +170,6 @@ section{
  max-width:900px;
  margin:35px auto;
 }
-
 .card{
  background:#fffaf1;
  padding:40px 20px;
@@ -222,24 +177,18 @@ section{
  box-shadow:0 8px 25px #8a70421c;
  transition:.3s;
 }
-
-.card:hover{
- transform:translateY(-7px);
-}
-
+.card:hover{transform:translateY(-7px)}
 .card h2{
  font-family:'Cormorant Garamond',serif;
  font-size:36px;
  font-weight:500;
 }
-
 .date{
  font-family:'Cormorant Garamond',serif;
  font-size:30px;
  color:#a17b4d;
  margin:20px 0;
 }
-
 .btn{
  display:inline-block;
  margin-top:20px;
@@ -252,7 +201,6 @@ section{
 }
 
 /* MUSIC */
-
 .music-control{
  position:fixed;
  right:18px;
@@ -269,17 +217,13 @@ section{
 }
 
 /* FOOTER */
-
 footer{
  background:#49372b;
  color:#f8f2e8;
  padding:45px 15px;
  text-align:center;
 }
-
-footer .script{
- font-size:55px;
-}
+footer .script{font-size:55px}
 
 @media(max-width:500px){
  .cover-title{font-size:52px}
@@ -299,7 +243,6 @@ footer .script{
 </audio>
 
 <!-- SEPARATE FIRST PAGE -->
-
 <div id="cover">
  <div class="cover-box">
 
@@ -311,9 +254,7 @@ footer .script{
 
   <div class="divider" style="background:#e6cf9c"></div>
 
-  <p class="small">
-   TOGETHER WITH THEIR FAMILIES
-  </p>
+  <p class="small">TOGETHER WITH THEIR FAMILIES</p>
 
   <h2 style="font-family:'Cormorant Garamond';font-size:35px;margin-top:20px">
    Request The Pleasure Of Your Company
@@ -326,9 +267,7 @@ footer .script{
  </div>
 </div>
 
-
 <!-- MAIN INVITATION -->
-
 <main id="invitation">
 
 <header class="hero">
@@ -339,9 +278,7 @@ footer .script{
  </div>
 </header>
 
-
 <!-- COUPLE DETAILS -->
-
 <section>
 
  <p class="small">WITH LOVE AND BLESSINGS</p>
@@ -351,19 +288,19 @@ footer .script{
  <div class="names">Bhawan Kewlani</div>
 
  <p class="parents">
-  S/O Vidya Lal Chand Kewlani
+  S/O Lal Chand Kewlani<br>
+  S/O Vidya Kewlani
  </p>
 
  <div class="divider"></div>
 
- <h2 style="font-family:'Great Vibes';font-size:45px">
-  &
- </h2>
+ <h2 style="font-family:'Great Vibes';font-size:45px">&</h2>
 
  <div class="names">Nandni Mukhi</div>
 
  <p class="parents">
-  D/O Rani Babu Mukhi
+  D/O Babu Mukhi<br>
+  D/O Rani Mukhi
  </p>
 
  <p style="line-height:2">
@@ -373,9 +310,7 @@ footer .script{
 
 </section>
 
-
 <!-- COUNTDOWN -->
-
 <section class="count-section">
 
  <h2 class="section-title">Save The Date</h2>
@@ -405,12 +340,9 @@ footer .script{
   </div>
 
  </div>
-
 </section>
 
-
 <!-- WEDDING EVENTS -->
-
 <section>
 
  <h2 class="section-title">Wedding Celebrations</h2>
@@ -419,18 +351,11 @@ footer .script{
 
  <div class="events">
 
-  <!-- RECEPTION -->
-
   <div class="card">
-
    <p class="small">FIRST CELEBRATION</p>
-
    <h2>Reception</h2>
-
    <p class="date">23 January 2027</p>
-
    <div class="divider"></div>
-
    <p>Global Palace</p>
    <p>Hyderabad</p>
 
@@ -439,22 +364,13 @@ footer .script{
    target="_blank">
    VIEW LOCATION
    </a>
-
   </div>
 
-
-  <!-- MEHNDI -->
-
   <div class="card">
-
    <p class="small">SECOND CELEBRATION</p>
-
    <h2>Mehndi Night</h2>
-
    <p class="date">24 January 2027</p>
-
    <div class="divider"></div>
-
    <p>Qasim Banquet</p>
    <p>Hyderabad</p>
 
@@ -463,16 +379,12 @@ footer .script{
    target="_blank">
    VIEW LOCATION
    </a>
-
   </div>
 
  </div>
-
 </section>
 
-
 <!-- ENDING -->
-
 <section style="background:#eee4d4">
 
  <h2 class="section-title">Your Presence Is Our Gift</h2>
@@ -488,113 +400,87 @@ footer .script{
 
 </section>
 
-
 <footer>
-
  <p class="script">With Love</p>
-
  <p class="small" style="margin-top:15px">
   BHAWAN & NANDNI • 2027
  </p>
-
 </footer>
 
 </main>
 
-
 <!-- MUSIC BUTTON -->
-
 <button class="music-control" id="musicButton"
  onclick="toggleMusic()">
  ♫ Pause Music
 </button>
 
-
 <script>
 
-/* OPEN INVITATION + START MUSIC */
-
+/* OPEN INVITATION */
 function openInvitation(){
 
- const cover = document.getElementById("cover");
- const invitation = document.getElementById("invitation");
- const song = document.getElementById("weddingSong");
- const musicButton = document.getElementById("musicButton");
+ const cover=document.getElementById("cover");
+ const invitation=document.getElementById("invitation");
+ const song=document.getElementById("weddingSong");
+ const musicButton=document.getElementById("musicButton");
 
  cover.classList.add("hide");
-
  invitation.classList.add("show");
 
- musicButton.style.display = "block";
+ musicButton.style.display="block";
 
  song.play().then(()=>{
-  musicButton.innerHTML = "♫ Pause Music";
+  musicButton.innerHTML="♫ Pause Music";
  }).catch(()=>{
-  musicButton.innerHTML = "♫ Play Music";
+  musicButton.innerHTML="♫ Play Music";
  });
 
- window.scrollTo({
-  top:0,
-  behavior:"smooth"
- });
-
+ window.scrollTo({top:0,behavior:"smooth"});
 }
-
 
 /* MUSIC PLAY / PAUSE */
-
 function toggleMusic(){
 
- const song = document.getElementById("weddingSong");
- const button = document.getElementById("musicButton");
+ const song=document.getElementById("weddingSong");
+ const button=document.getElementById("musicButton");
 
  if(song.paused){
-
   song.play().then(()=>{
-   button.innerHTML = "♫ Pause Music";
+   button.innerHTML="♫ Pause Music";
   }).catch(()=>{
-   button.innerHTML = "♫ Play Music";
+   button.innerHTML="♫ Play Music";
   });
-
  }else{
-
   song.pause();
-  button.innerHTML = "♫ Play Music";
-
+  button.innerHTML="♫ Play Music";
  }
-
 }
 
-
 /* COUNTDOWN */
-
-const weddingDate =
+const weddingDate=
  new Date("January 23, 2027 00:00:00").getTime();
 
 function updateCountdown(){
 
- const now = new Date().getTime();
- const distance = weddingDate-now;
+ const now=new Date().getTime();
+ const distance=weddingDate-now;
 
- if(distance <= 0){
-
-  document.getElementById("countdown").innerHTML =
+ if(distance<=0){
+  document.getElementById("countdown").innerHTML=
   "The celebrations have begun!";
-
   return;
-
  }
 
- const d = Math.floor(distance/(1000*60*60*24));
- const h = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
- const m = Math.floor((distance%(1000*60*60))/(1000*60));
- const s = Math.floor((distance%(1000*60))/1000);
+ const d=Math.floor(distance/(1000*60*60*24));
+ const h=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+ const m=Math.floor((distance%(1000*60*60))/(1000*60));
+ const s=Math.floor((distance%(1000*60))/1000);
 
  document.getElementById("days").innerText=d;
  document.getElementById("hours").innerText=h;
  document.getElementById("minutes").innerText=m;
  document.getElementById("seconds").innerText=s;
-
 }
 
 updateCountdown();
